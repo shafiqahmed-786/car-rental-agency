@@ -1,0 +1,101 @@
+/* ================================
+   GLOBAL STYLES
+================================ */
+
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+
+/* ================================
+   CARD STYLING
+================================ */
+
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+
+/* ================================
+   FORM STYLING
+================================ */
+
+form {
+    max-width: 500px;
+}
+
+input,
+select {
+    border-radius: 6px !important;
+}
+
+input:focus,
+select:focus {
+    box-shadow: 0 0 0 0.15rem rgba(13, 110, 253, 0.25);
+}
+
+
+/* ================================
+   BUTTON STYLING
+================================ */
+
+.btn-primary {
+    background-color: #0d6efd;
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+.btn-warning {
+    color: #fff;
+}
+
+.btn-success {
+    background-color: #198754;
+    border: none;
+}
+
+
+/* ================================
+   NAVBAR STYLING
+================================ */
+
+.navbar-brand {
+    font-weight: 600;
+}
+
+.navbar-text {
+    font-size: 0.95rem;
+}
+
+
+/* ================================
+   ALERT STYLING
+================================ */
+
+.alert {
+    border-radius: 8px;
+}
+
+
+/* ================================
+   PAGE CONTAINER SPACING
+================================ */
+
+.page-container {
+    margin-top: 40px;
+}
